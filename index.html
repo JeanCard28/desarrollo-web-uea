@@ -1,16 +1,93 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sistema de Gestión de Clientes | Fibra Óptica</title>
+  <meta name="description" content="Proyecto académico de sitio web institucional para una empresa ficticia de internet por fibra óptica.">
+  <title>FibraNet Ecuador | Internet por fibra óptica</title>
+  <style>
+    :root{--azul:#10264b;--celeste:#11a7d7;--fondo:#f2f6fb;--texto:#243247}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--texto);background:var(--fondo);line-height:1.7}
+    header{background:linear-gradient(125deg,#10264b,#1768a0);color:white;padding:55px 20px;text-align:center}header h1{font-size:clamp(2rem,5vw,3.4rem);margin:0}header p{margin:10px 0 0;font-size:1.1rem}
+    nav{background:#0b1c38;position:sticky;top:0;z-index:2}nav ul{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;list-style:none;margin:0;padding:13px}nav a{color:white;text-decoration:none;font-weight:bold}nav a:hover,nav a:focus{color:#70d8ff}
+    .contenedor{max-width:1080px;margin:auto;padding:28px 20px}section,aside{background:white;padding:28px;margin-bottom:24px;border-radius:15px;box-shadow:0 5px 18px #10264b12;scroll-margin-top:80px}h2{color:var(--azul);margin-top:0;border-left:5px solid var(--celeste);padding-left:12px}h3{color:#13588b}
+    .hero{background:#e2f4ff}.boton{display:inline-block;background:#12669d;color:white;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold}.boton:hover{background:#0b456e}
+    .imagen{display:block;width:100%;max-height:370px;object-fit:cover;border-radius:12px;margin-top:18px}.servicios{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;list-style:none;padding:0}.servicios li{background:#eff7ff;padding:18px;border-radius:12px;border-left:4px solid var(--celeste)}
+    .video{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px}.video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}a{color:#096a9d}footer{background:#0b1c38;color:white;text-align:center;padding:24px 15px}footer p{margin:5px}
+    @media(max-width:600px){section,aside{padding:20px}header{padding:38px 15px}}
+  </style>
 </head>
 <body>
-  <h1>Sistemas de Gestión de Clientes de Internet por Fibra Óptica</h1>
-  <h2>Plataforma para administrar clientes, planes de internet y servicios contratados</h2>
-  <h3>Desarrollado por Jean Carlos Delgado Cepeda</h3>
-  <p>Bienvenido al proyecto de Desarrollo de Aplicaciones Web de la Universidad Estatal Amazónica.</p>
+  <header>
+    <h1>FibraNet Ecuador</h1>
+    <p>Conectamos ideas, personas y oportunidades mediante fibra óptica.</p>
+  </header>
+
+  <nav aria-label="Navegación principal">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#quienes-somos">Quiénes Somos</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main class="contenedor">
+    <section id="inicio" class="hero">
+      <h2>Inicio</h2>
+      <p>Bienvenidos a FibraNet Ecuador, un proyecto académico que presenta una propuesta de servicios de conectividad por fibra óptica para hogares, estudiantes y negocios. Nuestro objetivo es mostrar cómo una empresa puede informar sobre sus soluciones digitales mediante un sitio web claro y accesible.</p>
+      <a class="boton" href="#servicios">Conoce nuestros servicios</a>
+    </section>
+
+    <section id="quienes-somos">
+      <h2>Quiénes Somos</h2>
+      <p>FibraNet Ecuador es una empresa ficticia creada como caso práctico para la asignatura Desarrollo de Aplicaciones Web. Su propuesta se centra en ofrecer soluciones de acceso a internet mediante tecnología de fibra óptica, considerando las necesidades de comunicación de hogares, estudiantes, emprendedores y pequeñas empresas. El proyecto busca representar una organización que valora la atención al cliente, la transparencia de la información y el acompañamiento técnico durante el proceso de contratación y uso del servicio. Además, plantea la importancia de contar con una conexión adecuada para estudiar en línea, participar en videollamadas, trabajar a distancia y utilizar plataformas digitales. A través de este sitio web institucional se presentan sus servicios, sus canales de contacto y contenidos informativos. La finalidad es aplicar correctamente la estructura HTML5 y las etiquetas semánticas, facilitando una navegación organizada y comprensible para diferentes usuarios.</p>
+      <img class="imagen" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Infraestructura tecnológica con equipos de red en un centro de datos" loading="lazy">
+      <p><small>Imagen ilustrativa de infraestructura tecnológica, obtenida de Unsplash. Requiere conexión a internet.</small></p>
+    </section>
+
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <p>Estas son las principales soluciones que contempla nuestra propuesta institucional:</p>
+      <ul class="servicios">
+        <li><strong>Internet residencial</strong><br>Conectividad para actividades del hogar, entretenimiento y educación.</li>
+        <li><strong>Internet para negocios</strong><br>Alternativas de conexión para comercios y emprendimientos.</li>
+        <li><strong>Asesoría técnica</strong><br>Orientación sobre equipos, cobertura y uso de la red.</li>
+        <li><strong>Atención al cliente</strong><br>Canales para consultas, solicitudes e información de servicios.</li>
+      </ul>
+      <article>
+        <h3>Conoce más sobre la fibra óptica</h3>
+        <p>El siguiente video educativo explica conceptos relacionados con la tecnología utilizada en las redes de comunicación. El video debe comprobarse en el navegador antes de entregar la tarea.</p>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/0MwMkBET_5I" title="Video educativo sobre fibra óptica" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <p><a href="https://www.youtube.com/results?search_query=como+funciona+la+fibra+optica" target="_blank" rel="noopener noreferrer">Buscar videos educativos sobre fibra óptica en YouTube</a>.</p>
+      </article>
+    </section>
+
+    <aside aria-label="Información complementaria">
+      <h2>Información adicional</h2>
+      <p><strong>Promoción académica de ejemplo:</strong> consulta sobre instalación y disponibilidad de cobertura. No representa una oferta comercial real.</p>
+      <p><strong>Horario ilustrativo de atención:</strong> lunes a viernes, de 08:00 a 17:00. Este horario es ficticio y se utiliza únicamente para demostrar la etiqueta <code>aside</code>.</p>
+    </aside>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Los siguientes datos son ilustrativos y deben reemplazarse por información autorizada si el sitio se utiliza públicamente.</p>
+      <ul>
+        <li><strong>Correo:</strong> <a href="mailto:contacto@example.com">contacto@example.com</a> (dirección de ejemplo).</li>
+        <li><strong>Teléfono:</strong> +593 00 000 0000 (número ficticio, no operativo).</li>
+        <li><strong>Dirección:</strong> Santo Domingo de los Tsáchilas, Ecuador (ubicación referencial, sin oficina física declarada).</li>
+        <li><strong>Facebook:</strong> <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Visitar Facebook</a>.</li>
+        <li><strong>Instagram:</strong> <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Visitar Instagram</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Jean Carlos Delgado Cepeda</strong></p>
+    <p>Desarrollo de Aplicaciones Web | Universidad Estatal Amazónica | 2026</p>
+    <p>Proyecto académico demostrativo: FibraNet Ecuador.</p>
+  </footer>
 </body>
 </html>
-
